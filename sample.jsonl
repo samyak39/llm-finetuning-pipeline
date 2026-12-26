@@ -1,0 +1,3 @@
+{"prompt":"Classify a patch that fixes the target but breaks one existing test.","completion":"Regression"}
+{"prompt":"Classify a patch with a passing target and no broken tests.","completion":"Resolved"}
+{"prompt":"Classify a patch with a failing target and no broken tests.","completion":"Unresolved"}
